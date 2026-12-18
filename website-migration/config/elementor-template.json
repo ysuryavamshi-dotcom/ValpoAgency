@@ -1,0 +1,107 @@
+{
+  "title": "Service Area Page Template (Reference Page 12330 Structure)",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "template": "elementor_header_footer"
+  },
+  "notes": "Reusable Elementor template matching the widget IDs of updated template page 12330 (/bowie-md/). When importing directly inside WordPress, set Template Source = 'Existing Page ID (12330)' to inherit 100% of live global styles, backgrounds, responsive settings, and embedded Elementor templates.",
+  "content": [
+    {
+      "id": "a32ca65",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed"
+      },
+      "elements": [
+        {
+          "id": "50638e9",
+          "elType": "container",
+          "settings": {},
+          "elements": [
+            {
+              "id": "c3a2d83",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "{{HERO_H1}}",
+                "header_size": "h1"
+              },
+              "elements": []
+            },
+            {
+              "id": "2d1b55e",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "{{HERO_SUBTITLE}}",
+                "header_size": "h2"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7ef069",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed"
+      },
+      "elements": [
+        {
+          "id": "9e3ce54",
+          "elType": "container",
+          "settings": {},
+          "elements": [
+            {
+              "id": "5a6436d",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "{{MAIN_CONTENT_HTML}}"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e786b78",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed"
+      },
+      "elements": [
+        {
+          "id": "96a7443",
+          "elType": "container",
+          "settings": {},
+          "elements": [
+            {
+              "id": "8575f11",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Contact Us",
+                "header_size": "h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "8b60d61",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Contact Green Holly Arborists today to schedule your free tree care estimate.</p>"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "project_name": "greenhollyarborists-service-page-migration",
+  "source": {
+    "base_url": "https://www.greenhollyarborists.com",
+    "sitemap_url": "https://www.greenhollyarborists.com/sitemap.xml",
+    "url_filter_prefix": "/sap/",
+    "user_agent": "Mozilla/5.0 (compatible; WebsiteMigrationBot/1.0)",
+    "request_delay_seconds": 0.5,
+    "timeout_seconds": 20,
+    "max_retries": 3,
+    "retry_backoff_seconds": 2.0,
+    "respect_robots_txt": true
+  },
+  "destination": {
+    "base_url": "https://greenhollyarborists.mystagingwebsite.com",
+    "trailing_slash": true,
+    "url_map": {
+      "/": "/",
+      "/about": "/about/",
+      "/aerial-tree-inspection": "/aerial-tree-inspection/",
+      "/blog": "/blog/",
+      "/careers": "/careers/",
+      "/certified-arborist-consultations": "/certified-arborist-consultations/",
+      "/commercial-and-hoa-tree-services": "/commercial-and-hoa-tree-services/",
+      "/contact": "/contact/",
+      "/deadwood-removal": "/deadwood-removal/",
+      "/emergency-tree-removal-from-homes-structures": "/emergency-tree-removal-from-homes-structures/",
+      "/emergency-tree-services": "/emergency-tree-services/",
+      "/faqs": "/faqs/",
+      "/faq": "/faqs/",
+      "/gallery": "/gallery/",
+      "/general-tree-services": "/general-tree-services/",
+      "/hazardous-tree-removal": "/hazardous-tree-removal/",
+      "/ornamental-pruning": "/ornamental-pruning/",
+      "/pruning-and-trimming": "/pruning-and-trimming/",
+      "/request-free-quote-form": "/request-free-quote-form/",
+      "/resistograph-and-tree-risk-assessment": "/resistograph-and-tree-risk-assessment/",
+      "/reviews": "/reviews/",
+      "/serving-area": "/serving-area/",
+      "/specialized-tree-services": "/specialized-tree-services/",
+      "/storm-damage-fallen-tree-removal": "/storm-damage-fallen-tree-removal/",
+      "/tree-cabling": "/tree-cabling/",
+      "/tree-care-and-maintenance": "/tree-care-and-maintenance/",
+      "/tree-planting": "/tree-planting/",
+      "/tree-removal": "/tree-removal/"
+    },
+    "map_sap_paths_directly": true
+  },
+  "extraction": {
+    "main_container_selector": "#dm_content",
+    "section_selector": "section.flex-element.section",
+    "hero_section_index": 0,
+    "content_section_index": 2,
+    "content_block_selector": ".dmNewParagraph",
+    "content_block_index": 0,
+    "fallback_content_selectors": [
+      "main",
+      "article",
+      "[role='main']",
+      "#content",
+      ".entry-content"
+    ],
+    "exclude_selectors": [
+      "header",
+      "nav",
+      "footer",
+      "aside",
+      "form",
+      "script",
+      "style",
+      "noscript",
+      "iframe",
+      "svg",
+      "img",
+      "picture",
+      "video",
+      "audio",
+      "source",
+      "canvas",
+      ".breadcrumb",
+      ".breadcrumbs",
+      ".cookie-notice",
+      ".popup",
+      ".modal",
+      "[role='navigation']",
+      "[role='banner']",
+      "[role='contentinfo']",
+      "[data-element-type='dContactUsRespId']"
+    ],
+    "exclude_heading_texts": [
+      "Hero Request Form",
+      "Request Lorem Epsom",
+      "Reviews",
+      "Learn more about"
+    ],
+    "separate_contact_us_section": false,
+    "normalize_headings_min_level": 2,
+    "strip_h1_from_body": true,
+    "min_word_count_warning": 150,
+    "html_formatting": {
+      "enabled": true,
+      "promote_min_heading_to_h2": true,
+      "allowed_template_classes": [
+        "green-bg",
+        "black-bg",
+        "text-white",
+        "contact-btns",
+        "btn-green",
+        "btn-white"
+      ],
+      "section_wrappers": [
+        {
+          "heading_match": "why choose",
+          "wrapper_class": "green-bg text-white",
+          "append_html": ""
+        },
+        {
+          "heading_match": "contact us",
+          "wrapper_class": "black-bg text-white",
+          "append_html": "<div class=\"contact-btns\">\n<a class=\"btn-green\" href=\"/contact/\">Request a Free Estimate</a>\n<a class=\"btn-white\" href=\"/general-tree-services/\">Our Services</a>\n</div>"
+        }
+      ]
+    }
+  },
+  "elementor": {
+    "template_source": "page_id",
+    "template_page_id": 12330,
+    "template_json_path": "config/elementor-template.json",
+    "page_template": "elementor_header_footer",
+    "widgets": {
+      "hero_h1_widget_id": "c3a2d83",
+      "hero_subtitle_widget_id": "2d1b55e",
+      "content_widget_id": "5a6436d",
+      "cta_heading_widget_id": "",
+      "cta_content_widget_id": ""
+    },
+    "remove_element_ids": [],
+    "regenerate_element_ids": false
+  },
+  "wordpress": {
+    "post_type": "page",
+    "post_status": "draft",
+    "permalink_mode": "permalink_manager",
+    "fallback_hierarchical_parents": true,
+    "seo_plugin": "rank_math",
+    "canonical_mode": "omit_for_auto_self",
+    "title_format": "{h1} | {location}",
+    "slug_format": "{category}-{location_slug}"
+  },
+  "paths": {
+    "urls_csv": "config/urls.csv",
+    "raw_html_dir": "data/raw-html",
+    "extracted_json": "data/extracted-content.json",
+    "extraction_report_csv": "reports/extraction-report.csv",
+    "migration_report_csv": "reports/migration-report.csv",
+    "logs_dir": "logs"
+  }
+}
