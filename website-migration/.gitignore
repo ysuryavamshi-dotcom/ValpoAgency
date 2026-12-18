@@ -1,0 +1,22 @@
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Cached HTML and local runtime state (keep structure via .gitkeep)
+data/raw-html/*.html
+logs/*.log
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
